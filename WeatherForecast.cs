@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 namespace IdentityWebAPI
+=======
+namespace BikeDealerMgmtAPI
+>>>>>>> origin/development
 {
     public class WeatherForecast
     {

@@ -1,0 +1,490 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\gitignore.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:gitignore.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\bikedealermgmtapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:bikedealermgmtapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\controllers\\bikecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:controllers\\bikecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\migrations\\20260417051018_initauthdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:migrations\\20260417051018_initauthdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\models\\dealermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:models\\dealermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\models\\dealer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:models\\dealer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\models\\bikedealerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:models\\bikedealerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\models\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:models\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\dealermasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\dealermasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\bikeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\bikeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\models\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\controllers\\dealercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:controllers\\dealercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\authserviceapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\controllers\\dealermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:controllers\\dealermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\idealermasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\idealermasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\dealerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\dealerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\idealerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\idealerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|c:\\teksystems\\projects\\bikedealermgmtapi\\sevices\\ibikeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA8B6D4B-09A4-48F8-937D-76B6099978A3}|BikeDealerMgmtAPI.csproj|solutionrelative:sevices\\ibikeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D8F1BA-E31A-4746-BD5E-A84BE68C9C6C}|..\\AuthServiceAPI\\AuthServiceAPI.csproj|c:\\teksystems\\projects\\authserviceapi\\migrations\\20260417054610_initauthdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gitignore.txt",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\gitignore.txt",
+              "RelativeDocumentMoniker": "gitignore.txt",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\gitignore.txt",
+              "RelativeToolTip": "gitignore.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-20T11:27:28.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DealerMaster.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\DealerMaster.cs",
+              "RelativeDocumentMoniker": "Models\\DealerMaster.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\DealerMaster.cs",
+              "RelativeToolTip": "Models\\DealerMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:33:29.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260417051018_InitAuthDb.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Migrations\\20260417051018_InitAuthDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260417051018_InitAuthDb.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Migrations\\20260417051018_InitAuthDb.cs",
+              "RelativeToolTip": "Migrations\\20260417051018_InitAuthDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:10:19.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BikeController.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\BikeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BikeController.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\BikeController.cs",
+              "RelativeToolTip": "Controllers\\BikeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:50:59.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BikeDealerMgmtAPI.csproj",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\BikeDealerMgmtAPI.csproj",
+              "RelativeDocumentMoniker": "BikeDealerMgmtAPI.csproj",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\BikeDealerMgmtAPI.csproj",
+              "RelativeToolTip": "BikeDealerMgmtAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T05:17:39.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dealer.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\Dealer.cs",
+              "RelativeDocumentMoniker": "Models\\Dealer.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\Dealer.cs",
+              "RelativeToolTip": "Models\\Dealer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:32:25.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BikeDealerDbContext.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\BikeDealerDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\BikeDealerDbContext.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\BikeDealerDbContext.cs",
+              "RelativeToolTip": "Models\\BikeDealerDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:35:33.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Bike.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\Bike.cs",
+              "RelativeDocumentMoniker": "Models\\Bike.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Models\\Bike.cs",
+              "RelativeToolTip": "Models\\Bike.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:33:01.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DealerMasterService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\DealerMasterService.cs",
+              "RelativeDocumentMoniker": "Sevices\\DealerMasterService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\DealerMasterService.cs",
+              "RelativeToolTip": "Sevices\\DealerMasterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:44:01.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Models\\RegisterModel.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Models\\RegisterModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:59:44.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Services\\IAuthService.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:00:43.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Program.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Program.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:59:06.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\appsettings.json",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\appsettings.json",
+              "RelativeToolTip": "..\\AuthServiceAPI\\appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T04:58:13.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BikeService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\BikeService.cs",
+              "RelativeDocumentMoniker": "Sevices\\BikeService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\BikeService.cs",
+              "RelativeToolTip": "Sevices\\BikeService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAtwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:38:34.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:36:55.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Services\\AuthService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:01:17.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T04:36:02.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Models\\LoginModel.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:00:05.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DealerController.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\DealerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DealerController.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\DealerController.cs",
+              "RelativeToolTip": "Controllers\\DealerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:47:33.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:02:08.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Data\\AuthDbContext.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:57:59.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260417054610_InitAuthDb.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Migrations\\20260417054610_InitAuthDb.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\Migrations\\20260417054610_InitAuthDb.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\Migrations\\20260417054610_InitAuthDb.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\Migrations\\20260417054610_InitAuthDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:46:11.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "..\\AuthServiceAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:01:32.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthServiceAPI.http",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\AuthServiceAPI\\AuthServiceAPI.http",
+              "RelativeDocumentMoniker": "..\\AuthServiceAPI\\AuthServiceAPI.http",
+              "ToolTip": "C:\\TekSystems\\Projects\\AuthServiceAPI\\AuthServiceAPI.http",
+              "RelativeToolTip": "..\\AuthServiceAPI\\AuthServiceAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-17T05:01:29.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DealerMasterController.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\DealerMasterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DealerMasterController.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Controllers\\DealerMasterController.cs",
+              "RelativeToolTip": "Controllers\\DealerMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:50:02.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDealerMasterService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IDealerMasterService.cs",
+              "RelativeDocumentMoniker": "Sevices\\IDealerMasterService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IDealerMasterService.cs",
+              "RelativeToolTip": "Sevices\\IDealerMasterService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:43:30.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DealerService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\DealerService.cs",
+              "RelativeDocumentMoniker": "Sevices\\DealerService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\DealerService.cs",
+              "RelativeToolTip": "Sevices\\DealerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:42:43.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IDealerService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IDealerService.cs",
+              "RelativeDocumentMoniker": "Sevices\\IDealerService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IDealerService.cs",
+              "RelativeToolTip": "Sevices\\IDealerService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:42:04.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBikeService.cs",
+              "DocumentMoniker": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IBikeService.cs",
+              "RelativeDocumentMoniker": "Sevices\\IBikeService.cs",
+              "ToolTip": "C:\\TekSystems\\Projects\\BikeDealerMgmtAPI\\Sevices\\IBikeService.cs",
+              "RelativeToolTip": "Sevices\\IBikeService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:37:40.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

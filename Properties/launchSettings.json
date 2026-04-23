@@ -4,8 +4,13 @@
     "windowsAuthentication": false,
     "anonymousAuthentication": true,
     "iisExpress": {
+<<<<<<< HEAD
       "applicationUrl": "http://localhost:20769",
       "sslPort": 44329
+=======
+      "applicationUrl": "http://localhost:32056",
+      "sslPort": 44393
+>>>>>>> origin/development
     }
   },
   "profiles": {
@@ -13,8 +18,13 @@
       "commandName": "Project",
       "dotnetRunMessages": true,
       "launchBrowser": true,
+<<<<<<< HEAD
       "launchUrl": "weatherforecast",
       "applicationUrl": "http://localhost:5140",
+=======
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5219",
+>>>>>>> origin/development
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
@@ -23,8 +33,13 @@
       "commandName": "Project",
       "dotnetRunMessages": true,
       "launchBrowser": true,
+<<<<<<< HEAD
       "launchUrl": "weatherforecast",
       "applicationUrl": "https://localhost:7095;http://localhost:5140",
+=======
+      "launchUrl": "swagger",
+      "applicationUrl": "https://localhost:7047;http://localhost:5219",
+>>>>>>> origin/development
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
@@ -32,7 +47,11 @@
     "IIS Express": {
       "commandName": "IISExpress",
       "launchBrowser": true,
+<<<<<<< HEAD
       "launchUrl": "weatherforecast",
+=======
+      "launchUrl": "swagger",
+>>>>>>> origin/development
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
