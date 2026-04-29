@@ -1,0 +1,6 @@
+@BikeDealerGateways_HostAddress = http://localhost:5031
+
+GET {{BikeDealerGateways_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
